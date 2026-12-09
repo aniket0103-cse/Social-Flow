@@ -17,46 +17,36 @@
             <h2 class="text-center mb-4"><u>Create an Account</u></h2>
 
             <form action="Home.html">
-
-                <!-- Full Name -->
                 <div class="form-floating mb-3">
-                    <input type="text" class="form-control" id="floatingInput" placeholder="Enter your full name"
-                        required>
-                    <label for="floatingInput">Name</label>
+                    <input type="text" class="form-control" id="signupName" placeholder="Enter your full name" required>
+                    <label for="signupName">Name</label>
                 </div>
 
-                <!-- Age -->
                 <div class="form-floating mb-3">
-                    <input type="" class="form-control" id="floatingInput" placeholder="Enter your age" required>
-                    <label for="floatingInput">Age</label>
+                    <input type="number" class="form-control" id="signupAge" placeholder="Enter your age" required>
+                    <label for="signupAge">Age</label>
                 </div>
 
-                <!-- Email Address -->
                 <div class="form-floating mb-3">
-                    <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" required
+                    <input type="email" class="form-control" id="signupEmail" placeholder="name@example.com" required
                         pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+.[a-zA-Z]{2,}">
-                    <label for="floatingInput">Email Address</label>
+                    <label for="signupEmail">Email Address</label>
                 </div>
 
-                <!-- Password -->
                 <div class="form-floating mb-3">
-                    <input type="password" class="form-control" id="floatingPassword" placeholder="Password" required>
-                    <label for="floatingPassword">Password</label>
+                    <input type="password" class="form-control" id="signupPassword" placeholder="Password" required>
+                    <label for="signupPassword">Password</label>
                 </div>
 
-                <!-- Confirm Password -->
                 <div class="form-floating mb-1">
-                    <input type="password" class="form-control" id="floatingPassword" placeholder="Confirm Password"
-                        required>
-                    <label for="floatingPassword">Confirm Password</label>
+                    <input type="password" class="form-control" id="signupConfirmPassword" placeholder="Confirm Password" required>
+                    <label for="signupConfirmPassword">Confirm Password</label>
                 </div>
 
-                <!-- Login -->
                 <div class="mb-2">
                     Already have an account? <a href="Login_Page.html">Login!</a>
                 </div>
 
-                <!-- Create Account Button -->
                 <div class="d-grid mb-1">
                     <button type="submit" class="btn btn-primary">
                         <a href="Home.html" class="text-white">Create Account</a>
