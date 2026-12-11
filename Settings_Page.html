@@ -24,9 +24,20 @@
             font-weight: bold;
         }
 
+        .search-form {
+            width: 100%;
+        }
+
+        @media (min-width: 576px) {
+            .search-form {
+                flex: 1;
+                max-width: 380px;
+            }
+        }
+
         .sidebar-link {
             display: block;
-            padding: 10px 14px;
+            padding: 8px 12px;
             border-radius: 8px;
             color: #333333;
             text-decoration: none;
@@ -47,41 +58,41 @@
 <body>
 
     <nav class="navbar sticky-top bg-white border-bottom py-2">
-        <div class="container gap-3">
-            <a href="Home.html" class="d-flex align-items-center gap-2 text-decoration-none">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2 gap-sm-3">
+            <a href="Home.html" class="d-flex align-items-center gap-2 text-decoration-none order-1">
                 <span class="brand-box">SF</span>
-                <span class="fs-5 fw-bold text-primary d-none d-sm-inline">Social Flow</span>
+                <span class="fs-5 fw-bold text-primary">Social Flow</span>
             </a>
 
-            <form action="Explore_Page.html" class="flex-grow-1" style="max-width: 380px;">
+            <a href="Create_Post.html" class="btn btn-primary btn-sm rounded-pill px-3 order-2 order-sm-3">New Post</a>
+
+            <form action="Explore_Page.html" class="search-form order-3 order-sm-2">
                 <input type="search" class="form-control rounded-pill bg-light" placeholder="Search...">
             </form>
-
-            <a href="Create_Post.html" class="btn btn-primary btn-sm rounded-pill px-3">New Post</a>
         </div>
     </nav>
 
     <main class="container my-4">
         <div class="row g-4">
 
-            <aside class="col-lg-3 d-none d-lg-block">
+            <aside class="col-12 col-lg-3">
                 <div class="card border-0 shadow-sm p-2">
-                    <nav class="d-flex flex-column gap-1">
+                    <nav class="d-flex flex-wrap flex-lg-column gap-1">
                         <a href="Home.html" class="sidebar-link">Home</a>
                         <a href="Explore_Page.html" class="sidebar-link">Explore</a>
                         <a href="Profile_Page.html" class="sidebar-link">Profile</a>
                         <a href="Notifications_Page.html" class="sidebar-link">Notifications</a>
                         <a href="Settings_Page.html" class="sidebar-link active">Settings</a>
-                        <hr class="my-1">
+                        <hr class="my-1 d-none d-lg-block">
                         <a href="Support.html" class="sidebar-link text-warning">Support</a>
                         <a href="Login_Page.html" class="sidebar-link text-danger">Log Out</a>
                     </nav>
                 </div>
             </aside>
 
-            <section class="col-lg-9 d-flex flex-column gap-4">
+            <section class="col-12 col-lg-9 d-flex flex-column gap-4">
 
-                <div class="card border-0 shadow-sm p-4">
+                <div class="card border-0 shadow-sm p-3 p-sm-4">
                     <h5 class="fw-bold mb-1">Account &amp; Profile Settings</h5>
                     <p class="text-muted small mb-4">Update how your profile appears across Social Flow.</p>
 
@@ -116,49 +127,49 @@
                             <textarea id="bioInput" class="form-control" rows="3" placeholder="Enter about yourself"></textarea>
                         </div>
 
-                        <div class="d-flex justify-content-end gap-2">
+                        <div class="d-flex flex-wrap justify-content-end gap-2">
                             <a href="Profile_Page.html" class="btn btn-light border rounded-pill px-4">Cancel</a>
                             <button type="submit" class="btn btn-primary rounded-pill px-4">Save Changes</button>
                         </div>
                     </form>
                 </div>
 
-                <div class="card border-0 shadow-sm p-4">
+                <div class="card border-0 shadow-sm p-3 p-sm-4">
                     <h6 class="fw-bold mb-3">Privacy &amp; Notifications</h6>
 
                     <div class="d-flex flex-column gap-3">
-                        <div class="form-check form-switch d-flex justify-content-between align-items-center ps-0 border-bottom pb-3">
+                        <div class="form-check form-switch d-flex justify-content-between align-items-center gap-3 ps-0 border-bottom pb-3">
                             <div>
                                 <label class="form-check-label fw-medium d-block" for="privateAcc">Private Account</label>
                                 <span class="text-muted small">Only approved followers can view your posts and stories.</span>
                             </div>
-                            <input class="form-check-input ms-3" type="checkbox" role="switch" id="privateAcc">
+                            <input class="form-check-input flex-shrink-0" type="checkbox" role="switch" id="privateAcc">
                         </div>
 
-                        <div class="form-check form-switch d-flex justify-content-between align-items-center ps-0 border-bottom pb-3">
+                        <div class="form-check form-switch d-flex justify-content-between align-items-center gap-3 ps-0 border-bottom pb-3">
                             <div>
                                 <label class="form-check-label fw-medium d-block" for="notifLikes">Likes &amp; Comments Alerts</label>
                                 <span class="text-muted small">Show activity notifications when people interact with your posts.</span>
                             </div>
-                            <input class="form-check-input ms-3" type="checkbox" role="switch" id="notifLikes">
+                            <input class="form-check-input flex-shrink-0" type="checkbox" role="switch" id="notifLikes">
                         </div>
 
-                        <div class="form-check form-switch d-flex justify-content-between align-items-center ps-0">
+                        <div class="form-check form-switch d-flex justify-content-between align-items-center gap-3 ps-0">
                             <div>
                                 <label class="form-check-label fw-medium d-block" for="onlineStatus">Show Active Status</label>
                                 <span class="text-muted small">Let friends see when you are online.</span>
                             </div>
-                            <input class="form-check-input ms-3" type="checkbox" role="switch" id="onlineStatus">
+                            <input class="form-check-input flex-shrink-0" type="checkbox" role="switch" id="onlineStatus">
                         </div>
                     </div>
                 </div>
 
-                <div class="card border-0 shadow-sm p-4 d-flex flex-row flex-wrap justify-content-between align-items-center gap-3">
+                <div class="card border-0 shadow-sm p-3 p-sm-4 d-flex flex-row flex-wrap justify-content-between align-items-center gap-3">
                     <div>
                         <h6 class="fw-bold mb-1">Security &amp; Session</h6>
                         <p class="text-muted small mb-0">Reset your password or switch to another Social Flow account.</p>
                     </div>
-                    <div class="d-flex gap-2">
+                    <div class="d-flex flex-wrap gap-2">
                         <a href="Forgot_Password.html" class="btn btn-outline-primary rounded-pill px-3">Reset Password</a>
                         <a href="Login_Page.html" class="btn btn-outline-danger rounded-pill px-3">Log Out</a>
                     </div>
