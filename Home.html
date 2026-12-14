@@ -7,11 +7,14 @@
     <title>Home - Social Flow</title>
     <link rel="icon" type="image/jpeg" href="favicon.jpg">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Internal CSS -->
     <style>
         body {
             background-color: #f4f6f9;
         }
 
+        /* Brand Logo Box */
         .brand-box {
             width: 34px;
             height: 34px;
@@ -24,6 +27,7 @@
             font-weight: bold;
         }
 
+        /* Responsive Search Bar */
         .search-form {
             width: 100%;
         }
@@ -35,6 +39,7 @@
             }
         }
 
+        /* Sidebar Links */
         .sidebar-link {
             display: block;
             padding: 8px 12px;
@@ -57,24 +62,30 @@
 
 <body>
 
+    <!-- Top Navigation Bar -->
     <nav class="navbar sticky-top bg-white border-bottom py-2">
         <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2 gap-sm-3">
+            <!-- Brand Logo -->
             <a href="Home.html" class="d-flex align-items-center gap-2 text-decoration-none order-1">
                 <span class="brand-box">SF</span>
                 <span class="fs-5 fw-bold text-primary">Social Flow</span>
             </a>
 
+            <!-- Create Post Button -->
             <a href="Create_Post.html" class="btn btn-primary btn-sm rounded-pill px-3 order-2 order-sm-3">New Post</a>
 
+            <!-- Search Bar -->
             <form action="Explore_Page.html" class="search-form order-3 order-sm-2">
                 <input type="search" class="form-control rounded-pill bg-light" placeholder="Search...">
             </form>
         </div>
     </nav>
 
+    <!-- Main Page Layout -->
     <main class="container my-4">
         <div class="row g-4">
 
+            <!-- Left Sidebar Navigation -->
             <aside class="col-12 col-lg-3">
                 <div class="card border-0 shadow-sm p-2">
                     <nav class="d-flex flex-wrap flex-lg-column gap-1">
@@ -90,7 +101,9 @@
                 </div>
             </aside>
 
+            <!-- Center Feed -->
             <section class="col-12 col-lg-6">
+                <!-- Post Card -->
                 <div class="card border-0 shadow-sm p-3">
                     <div class="mb-2">
                         <a href="Profile_Page.html" class="fw-bold text-dark text-decoration-none d-block">User Name</a>
@@ -102,6 +115,7 @@
                         <span>0 Comments</span>
                     </div>
 
+                    <!-- Post Action Buttons -->
                     <div class="d-flex flex-wrap gap-2 border-top pt-2">
                         <a href="Home.html" class="btn btn-light btn-sm flex-fill">Like</a>
                         <a href="Home.html" class="btn btn-light btn-sm flex-fill">Comment</a>
@@ -110,8 +124,10 @@
                 </div>
             </section>
 
+            <!-- Right Sidebar -->
             <aside class="col-12 col-lg-3">
                 <div class="row g-3">
+                    <!-- Trending Topics Card -->
                     <div class="col-12 col-md-6 col-lg-12">
                         <div class="card border-0 shadow-sm p-3 h-100">
                             <h6 class="fw-bold mb-3">Trending Topics</h6>
@@ -132,6 +148,7 @@
                         </div>
                     </div>
 
+                    <!-- Suggested People Card -->
                     <div class="col-12 col-md-6 col-lg-12">
                         <div class="card border-0 shadow-sm p-3 h-100">
                             <h6 class="fw-bold mb-3">Suggested People</h6>
